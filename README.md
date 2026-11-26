@@ -1,10 +1,10 @@
 # Editor y comparador de contratos OpenAPI
 
-Herramienta local (HTML + CSS + JavaScript, sin framework, sin servidor y sin red) para editar, validar, guardar (documento único o fragments) y comparar semánticamente contratos OpenAPI 3.0.x en YAML.
+Herramienta local para editar, validar, guardar (documento único o fragments) y comparar semánticamente contratos OpenAPI 3.0.x en YAML. La interfaz conserva la implementación existente HTML/CSS/JavaScript y se arranca desde una aplicación Angular.
 ## Uso (usuario final)
 
-1. Descomprime o copia la carpeta del proyecto.
-2. Haz doble clic en `index.html`. Funciona desde `file://`; no hace falta Node, `npm` ni servidor. Las dependencias ya están empaquetadas en `vendor/`.
+1. Instala Node.js compatible con Angular 22 y ejecuta `npm install`.
+2. Ejecuta `npm start` y abre la URL local que muestra Angular CLI. Para generar la versión de producción, ejecuta `npm run build`; el sitio queda en `dist/concord-angular/`.
 3. La aplicación arranca sin ningún contrato abierto. Desde la pantalla de inicio puedes abrir una carpeta o ficheros sueltos (también arrastrándolos), crear un contrato desde plantilla, reabrir un contrato reciente, cargar un ejemplo (si están activados en Ajustes) o comparar dos contratos.
 
 Guía breve:
